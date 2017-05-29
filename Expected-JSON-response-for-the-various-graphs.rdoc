@@ -30,5 +30,7 @@
 ]
 
 NOTE 1: If Department or Service, then the value is the department or service name. If specific service, value is either 'Applications' or 'Outputs'
+
 NOTE 2: If Department or Service, then value is the department or service name, if it is for a specific service, then it is the specific service name.
+
 NOTE 3: Order Matters, Name is the text associated with the specific step.
