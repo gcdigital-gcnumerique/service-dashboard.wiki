@@ -1,4 +1,4 @@
-// Bar Volume chart
+## ## Bar Volume chart
 
 // For Volumes by Department, Services, or Specific Service
 "name","Online","Telephone","InPerson","Mail" // This line needs to be included in the data
