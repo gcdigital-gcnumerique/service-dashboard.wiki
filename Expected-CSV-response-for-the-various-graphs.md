@@ -35,8 +35,8 @@ example
      "name","eEnabled"
 
 example:
-     "name","eEnabled"
-     "Registration",1
+       "name","eEnabled"
+       "Registration",1
 
 Expected values for `"eEnabled"` is are as follows
  1 = True
