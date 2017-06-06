@@ -40,8 +40,11 @@ example:
        "Registration",1
 
 Expected values for `"eEnabled"` is are as follows
+
  1 = True
+
  0 = False
+
 -1 = Not Applicable, this stage will be omitted from visualization and calculation.
 
 Order matters.
